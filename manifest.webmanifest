@@ -1,0 +1,15 @@
+{
+ "name":"밈까마을",
+ "short_name":"밈까마을",
+ "lang":"ko-KR",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#fff8e6",
+ "theme_color":"#fff8e6",
+ "icons":[
+   {"src":"art/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+   {"src":"art/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+   {"src":"art/icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}

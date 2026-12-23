@@ -1,7 +1,7 @@
 const prefix = "village:" + self.registration.scope + ":",
-  name = prefix + "1797953607853";
+  name = prefix + "1798026947749";
 self.addEventListener("install", (e) =>
-  e.waitUntil(caches.open(name).then((c) => c.addAll(["./","manifest.webmanifest","assets/index-CfycnP2Y.css","assets/index-CDpx3oql.js"]))),
+  e.waitUntil(caches.open(name).then((c) => c.addAll(["./","manifest.webmanifest","assets/index-C6QGhXlj.css","assets/index-W4RyGDFS.js"]))),
 );
 self.addEventListener("message", (e) => {
   if (e.data === "apply") self.skipWaiting();
